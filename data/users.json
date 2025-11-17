@@ -1,0 +1,26 @@
+[
+    {
+        "borrowed_books": [],
+        "email": "admin@library.com",
+        "name": "Admin User",
+        "password_hash": "",
+        "role": "admin",
+        "user_id": 100
+    },
+    {
+        "borrowed_books": [],
+        "email": "john@example.com",
+        "name": "John Doe",
+        "password_hash": "",
+        "role": "member",
+        "user_id": 101
+    },
+    {
+        "borrowed_books": [],
+        "email": "jane@example.com",
+        "name": "Jane Smith",
+        "password_hash": "",
+        "role": "member",
+        "user_id": 102
+    }
+]

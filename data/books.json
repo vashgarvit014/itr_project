@@ -1,0 +1,37 @@
+[
+    {
+        "author": "F. Scott Fitzgerald",
+        "available": true,
+        "book_id": 1000,
+        "genre": "Classic",
+        "title": "The Great Gatsby"
+    },
+    {
+        "author": "Harper Lee",
+        "available": true,
+        "book_id": 1001,
+        "genre": "Fiction",
+        "title": "To Kill a Mockingbird"
+    },
+    {
+        "author": "George Orwell",
+        "available": true,
+        "book_id": 1002,
+        "genre": "Dystopian",
+        "title": "1984"
+    },
+    {
+        "author": "J.R.R. Tolkien",
+        "available": true,
+        "book_id": 1003,
+        "genre": "Fantasy",
+        "title": "The Hobbit"
+    },
+    {
+        "author": "Jane Austen",
+        "available": true,
+        "book_id": 1004,
+        "genre": "Romance",
+        "title": "Pride and Prejudice"
+    }
+]
